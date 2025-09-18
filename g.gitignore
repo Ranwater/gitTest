@@ -1,0 +1,18 @@
+# 忽略所有 .log 文件
+*.log
+
+# 忽略 node_modules 整个文件夹
+node_modules/
+
+# 忽略 IDE的配置文件夹
+.vscode/
+.idea/
+
+# 忽略系统文件
+.DS_Store
+
+# 忽略编译输出目录
+bin/
+obj/
+__pycache__/
+*.pyc
